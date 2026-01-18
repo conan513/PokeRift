@@ -1,0 +1,8 @@
+{
+  "name": "PokéRift: Infinite Horizons",
+  "description": "An open-world Pokémon MMO featuring all 1025 species, Gen 9 mechanics like Terastallization, and AI-powered image generation and animation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
